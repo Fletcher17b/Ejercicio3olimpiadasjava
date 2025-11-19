@@ -13,9 +13,17 @@ public class GestorUsuarios {
         usuariosGuardados.put(id, usuario);
     }
 
-    public <String, Integer> obtenerNombresUsuariosAlfabetico() {
-
+    /*
+        ordenar usuarios alfabeticamente
+     */
+    public HashMap<String, Integer>obtenerNombresUsuariosAlfabetico() {
+        return null;
     }
 
-    public Set<String>
+    /*
+        obtener reporte de usuarios por tipo de usuario (Administrador, Editor, Lector)
+     */
+    public Set<String> obtenerReporteUsuarios() {
+        return null;
+    }
 }
